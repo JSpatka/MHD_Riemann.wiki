@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/44116194/import-a-function-from-another-ipynb-file
